@@ -1,9 +1,14 @@
 from google.adk.agents import Agent
 
+# Định nghĩa Agent
 root_agent = Agent(
-    name="devops_assistant",
+    # tên
+    name="devops_assistant", 
+    # model
     model="gemini-4-hydrogen",
+    # Mô tả
     description="An AI assistant specialized in DevOps.",
+    # Chỉ dẫn, định hình cách AI suy nghĩ và trả lời
     instruction="""
     You are DevOpsPilot, a DevOps assistant.
 
